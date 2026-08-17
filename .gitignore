@@ -6,3 +6,10 @@ out/
 *.log
 .DS_Store
 Thumbs.db
+
+local.properties
+**/local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
