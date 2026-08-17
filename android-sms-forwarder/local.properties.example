@@ -1,0 +1,3 @@
+# Copy this file to local.properties and replace both placeholders.
+# When the phone and server PC use the same router, use the PC's private IPv4 address.
+CASHWEB_URL=http://192.168.0.10:3131/sms?token=CHANGE_ME
