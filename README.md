@@ -7,6 +7,7 @@ Minecraft Paper 기반 RPG 서버 플러그인과 캐시 충전 자동화 Androi
 - src/main/java/org/y0x79min/rPG_Server: 서버 플러그인 공개용 소스입니다.
 - android-sms-forwarder: 입금 문자를 Cashweb API로 전달하는 Android 앱입니다.
 - 원본 프로젝트의 운영 설정과 운영 데이터는 포함하지 않습니다.
+- 캐시 충전 화면의 계좌 안내 문구는 운영 설정의 `cash.deposit-account-display`에서 읽습니다.
 - DB 접속정보, 운영 서버 주소와 웹 접근 토큰은 공개용 플레이스홀더로 치환했습니다.
 - 서버 플러그인은 의존성과 리소스가 제외되어 독립 빌드되지 않으며, Android 앱은 별도 Gradle 프로젝트로 포함합니다.
 

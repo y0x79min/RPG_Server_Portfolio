@@ -189,6 +189,12 @@ public class CashChargeDialog {
      * 기존 캐시충전 안내창
      */
     private void openChargeDialog(Player player, Runnable returnAction) {
+        String accountDisplay = plugin.getConfig().getString("cash.deposit-account-display", "").strip();
+        if (accountDisplay.isEmpty()) {
+            player.sendMessage("§c캐시 충전 계좌 안내가 설정되지 않았습니다.");
+            return;
+        }
+
         String cashNick = plugin.getPlayerInfoManager().getCashNick(player);
 
         if (cashNick == null || cashNick.isBlank()) {
@@ -201,7 +207,7 @@ public class CashChargeDialog {
 
         Component body = Component.empty()
                 .append(Component.text("원하는 캐시만큼 아래 계좌에 입금해주세요.\n\n", NamedTextColor.WHITE))
-                .append(Component.text("케이뱅크 100-190-740159", NamedTextColor.AQUA).decorate(TextDecoration.BOLD))
+                .append(Component.text(accountDisplay, NamedTextColor.AQUA).decorate(TextDecoration.BOLD))
                 .append(Component.text("\n§e§l입금자 명§f: "))
                 .append(Component.text(cashNick, NamedTextColor.RED).decorate(TextDecoration.BOLD))
                 .append(Component.text("\n\n§4§l※§f§l입금자 명을 꼭 지켜주세요§4§l※\n\n"))
